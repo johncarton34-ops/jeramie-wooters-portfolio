@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeramie Wooters - Senior Software Engineer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .contact-info {
+            margin-top: 15px;
+            font-size: 0.95em;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        section {
+            background: white;
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            color: #667eea;
+            margin-bottom: 25px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .project-card {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            border-radius: 4px;
+            transition: transform 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+        }
+
+        .project-card h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-top: 15px;
+        }
+
+        .experience-item {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .experience-item:last-child {
+            border-bottom: none;
+        }
+
+        .experience-item h3 {
+            color: #667eea;
+            font-size: 1.2em;
+            margin-bottom: 5px;
+        }
+
+        .company {
+            font-weight: bold;
+            color: #764ba2;
+            margin-bottom: 5px;
+        }
+
+        .date {
+            color: #999;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill-tag {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 10px 15px;
+            border-radius: 20px;
+            text-align: center;
+            font-size: 0.9em;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        .intro-text {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Jeramie Wooters</h1>
+        <p>Senior Software Engineer | Cloud Architecture | Distributed Systems</p>
+        <div class="contact-info">
+            <a href="mailto:albertkibiwott@gmail.com">albertkibiwott@gmail.com</a>
+            <span>|</span>
+            <span>(717) 555-0147</span>
+            <span>|</span>
+            <span>York, Pennsylvania</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>Professional Summary</h2>
+            <p class="intro-text">
+                Accomplished Senior Software Engineer with 10+ years of professional experience designing, developing, and deploying large-scale distributed systems and cloud-native applications. Expertise spans full-stack development, microservices architecture, cloud infrastructure, and high-performance computing. Proven track record leading cross-functional engineering teams, architecting scalable solutions, and delivering mission-critical applications for Fortune 500 companies.
+            </p>
+            <p class="intro-text">
+                Advanced knowledge in software design patterns, system optimization, and enterprise software development. Recognized for technical leadership, innovation in software architecture, and substantial contributions to complex distributed systems.
+            </p>
+        </section>
+
+        <section>
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Microservices Architecture</h3>
+                    <p>Enterprise-grade microservices platform with Kubernetes orchestration, supporting 100+ services in production.</p>
+                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663375466677/7WkVdzAUvZG3bFB5saufjc/microservices-architecture-it3TyQDP4PJ8v43Bt4HPqx.webp" alt="Microservices Architecture">
+                </div>
+                <div class="project-card">
+                    <h3>Cloud Deployment Dashboard</h3>
+                    <p>Real-time monitoring and deployment dashboard for multi-cloud infrastructure across AWS, Azure, and GCP.</p>
+                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663375466677/7WkVdzAUvZG3bFB5saufjc/cloud-deployment-dashboard-6iDkDJ8dg3u4nHW8Pvs5eK.webp" alt="Cloud Dashboard">
+                </div>
+                <div class="project-card">
+                    <h3>Distributed Systems Design</h3>
+                    <p>High-availability distributed system with multi-region replication, consensus algorithms, and automatic failover.</p>
+                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663375466677/7WkVdzAUvZG3bFB5saufjc/distributed-systems-design-DCJuE6jgHNqA2wMJDZ9rD4.webp" alt="Distributed Systems">
+                </div>
+                <div class="project-card">
+                    <h3>API Gateway & Service Mesh</h3>
+                    <p>Advanced API gateway with request routing, authentication, rate limiting, and service mesh integration.</p>
+                    <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663375466677/7WkVdzAUvZG3bFB5saufjc/api-gateway-design-DxjvHhT52QBDj3CVAxJyjt.webp" alt="API Gateway">
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Professional Experience</h2>
+            
+            <div class="experience-item">
+                <h3>Senior Software Engineer</h3>
+                <div class="company">Google Cloud, New York, NY</div>
+                <div class="date">2022 – Present</div>
+                <p>Led development of large-scale distributed systems and cloud infrastructure supporting 100+ microservices in production. Architected containerized microservices platform for enterprise data processing with custom APIs and real-time analytics capabilities. Oversaw engineering team of six software engineers and three technical leads.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Software Engineer</h3>
+                <div class="company">Amazon Web Services, Seattle, WA</div>
+                <div class="date">2018 – 2022</div>
+                <p>Developed innovative backend solutions for AWS services, implementing high-throughput data ingestion and processing pipelines handling millions of requests per day. Designed infrastructure improvements that enhanced system performance and reliability across multiple services.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Software Development Engineer</h3>
+                <div class="company">Microsoft, Redmond, WA</div>
+                <div class="date">2014 – 2018</div>
+                <p>Collaborated on development of cloud-based software platforms and distributed systems architecture. Developed robust backend services for Azure cloud infrastructure, processing large-scale datasets and supporting millions of concurrent users.</p>
+            </div>
+
+            <div class="experience-item">
+                <h3>Junior Software Engineer</h3>
+                <div class="company">IBM, Armonk, NY</div>
+                <div class="date">2012 – 2014</div>
+                <p>Developed enterprise software solutions and backend services for large-scale systems. Contributed to development of distributed computing frameworks and data processing pipelines.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-tag">Python</div>
+                <div class="skill-tag">Java</div>
+                <div class="skill-tag">C++</div>
+                <div class="skill-tag">Go</div>
+                <div class="skill-tag">JavaScript</div>
+                <div class="skill-tag">TypeScript</div>
+                <div class="skill-tag">Kubernetes</div>
+                <div class="skill-tag">Docker</div>
+                <div class="skill-tag">AWS</div>
+                <div class="skill-tag">Azure</div>
+                <div class="skill-tag">GCP</div>
+                <div class="skill-tag">PostgreSQL</div>
+                <div class="skill-tag">MongoDB</div>
+                <div class="skill-tag">Redis</div>
+                <div class="skill-tag">Apache Kafka</div>
+                <div class="skill-tag">Terraform</div>
+                <div class="skill-tag">Spring Boot</div>
+                <div class="skill-tag">Node.js</div>
+                <div class="skill-tag">Microservices</div>
+                <div class="skill-tag">System Design</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div class="experience-item">
+                <h3>Ph.D. in Computer Science</h3>
+                <div class="company">University of Pennsylvania, Philadelphia, PA</div>
+                <div class="date">2012</div>
+                <p>Doctoral Research: Advanced algorithms and distributed systems architecture for large-scale data processing and analysis.</p>
+            </div>
+            <div class="experience-item">
+                <h3>M.S. in Computer Science</h3>
+                <div class="company">Stanford University, Stanford, CA</div>
+                <div class="date">2008</div>
+            </div>
+            <div class="experience-item">
+                <h3>B.S. in Computer Science</h3>
+                <div class="company">University of Pennsylvania, Philadelphia, PA</div>
+                <div class="date">2005</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Certifications & Affiliations</h2>
+            <ul style="margin-left: 20px;">
+                <li>AWS Certified Solutions Architect Professional</li>
+                <li>Kubernetes Application Developer Certified (CKAD)</li>
+                <li>IEEE Computer Society Member</li>
+                <li>ACM Member</li>
+                <li>Cloud Native Computing Foundation Member</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Jeramie Wooters. All rights reserved.</p>
+    </footer>
+</body>
+</html>
